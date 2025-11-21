@@ -1,0 +1,37 @@
+/* Apply to whole app if .dark-theme is on body or root */
+.dark-theme {
+    background-color: #0b1120;
+    color: #ffffff;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  /* Adjust navbar in dark mode */
+  .dark-theme .navbar {
+    background-color: #1a2238;
+    color: white;
+    box-shadow: none;
+  }
+  
+  /* Buttons */
+  .dark-theme .toggle-btn {
+    background-color: #333;
+    color: #fff;
+    border: 1px solid #555;
+  }
+  
+  /* Links */
+  .dark-theme a,
+  .dark-theme .nav-links li {
+    color: #ddd;
+  }
+  
+  .dark-theme .contact-section {
+    background-color: #111827;
+    color: white;
+  }
+  
+  /* Icons, cards, etc. */
+  .dark-theme .contact-icon {
+    color: #e0e0e0;
+  }
+  
